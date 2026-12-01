@@ -1,0 +1,34 @@
+{
+  "byCategory": {
+    "Food Delivery": "Cook simple meals at home or batch-prep lunches 2-3x/week instead of ordering delivery.",
+    "Dining Out": "Try meal-prepping weekday lunches and saving restaurant meals for special occasions.",
+    "Subscriptions": "Switch essential services to annual billing (often 15-20% cheaper) and pause unused memberships.",
+    "Entertainment": "Rotate one streaming or entertainment service per month instead of keeping multiple active.",
+    "Transport": "Use public transit, carpooling, or walk for short trips instead of ride-hailing.",
+    "Shopping": "Apply a 24-hour cooling-off rule and check secondhand or generic alternatives before buying.",
+    "Travel": "Book off-peak tickets early and compare budget stays.",
+    "Personal Care": "Look for refill packs or store-brand essentials with the same active ingredients."
+  },
+  "byKeyword": [
+    {
+      "keywords": ["netflix", "hulu", "disney", "max", "prime video", "apple tv", "stream"],
+      "hint": "Keep just one primary streaming service active and rotate monthly—or switch your favorite to an annual plan."
+    },
+    {
+      "keywords": ["uber eats", "doordash", "grubhub", "foodpanda", "deliveroo", "zomato", "swiggy"],
+      "hint": "Cook at home or pick up takeout directly to avoid 25-35% delivery markups and service fees."
+    },
+    {
+      "keywords": ["starbucks", "coffee", "cafe", "tea", "chai", "boba", "dunkin"],
+      "hint": "Brew coffee or tea at home/work 4 days a week and keep cafe visits as a weekend treat."
+    },
+    {
+      "keywords": ["uber", "lyft", "careem", "indrive", "bykea", "grab", "taxi", "cab"],
+      "hint": "Combine errands into one trip, compare Careem/inDrive/Bykea fares, or use metro/bus for regular commutes."
+    },
+    {
+      "keywords": ["gym", "fitness", "peloton"],
+      "hint": "If visits are infrequent, try pay-per-visit passes or free home/outdoor workouts."
+    }
+  ]
+}

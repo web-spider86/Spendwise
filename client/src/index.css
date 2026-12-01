@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  }
+}
+
+.skeleton {
+  @apply animate-pulse rounded-xl bg-slate-200 dark:bg-slate-800;
+}
+
+/* Creative Studio Theme */
+html.theme-creative body {
+  background: linear-gradient(135deg, #fdf2f8 0%, #eef2ff 48%, #ecfdf5 100%) fixed;
+  color: #1e1b4b;
+}
+
+html.theme-creative aside {
+  background: linear-gradient(180deg, #2e1065 0%, #312e81 55%, #1e1b4b 100%) !important;
+  color: #f5f3ff !important;
+  border-color: rgba(167, 139, 250, 0.25) !important;
+}
+
+html.theme-creative aside a,
+html.theme-creative aside button,
+html.theme-creative aside .text-slate-600,
+html.theme-creative aside .text-slate-500 {
+  color: #ddd6fe;
+}
+
+html.theme-creative aside a:hover {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+  color: #ffffff !important;
+}
+
+html.theme-creative aside a[aria-current='page'] {
+  background: linear-gradient(90deg, rgba(236, 72, 153, 0.35), rgba(139, 92, 246, 0.45)) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(244, 114, 182, 0.4);
+}
+
+html.theme-creative header {
+  background: rgba(255, 255, 255, 0.72) !important;
+  backdrop-filter: blur(12px);
+  border-color: rgba(196, 181, 253, 0.5) !important;
+}
+
+html.theme-creative main .bg-white {
+  background: rgba(255, 255, 255, 0.84) !important;
+  backdrop-filter: blur(10px);
+  border-color: rgba(196, 181, 253, 0.55) !important;
+  box-shadow: 0 8px 24px -6px rgba(109, 40, 217, 0.08);
+}
+
+html.theme-creative .bg-indigo-600 {
+  background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%) !important;
+}
+
+html.theme-creative .bg-indigo-600:hover {
+  filter: brightness(1.06);
+}

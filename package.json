@@ -1,0 +1,20 @@
+{
+  "name": "spendwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpendWise - Personal expense manager and spending leak analyzer",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c blue,green \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "build": "npm --workspace=server run build && npm --workspace=client run build",
+    "seed": "npm --workspace=server run seed",
+    "test": "npm --workspace=server run test",
+    "start": "concurrently \"npm --workspace=server run start\" \"npm --workspace=client run preview\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
